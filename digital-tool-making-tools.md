@@ -1,18 +1,23 @@
 a simple list of tools to make apps/web-sites
 
 Haxe
-  - not sure how HaxeUI with wxWidgets works, but it should provide native api...?
-  - using this for server-side code is awesome though, and node.js bindings work well
+  - HaxeUI allows native bindings through wxWidgets for desktop targets, but there are no mobile native UI bindings
+  - using this for server-side code is awesome though, and node.js bindings are well maintained
+  - can use NME and HaxeUI together to have the power of a core framework with native api bindings and the UI logic of HaxeUI. This combo allow for a lot of creative freedom.
+  - otherwise, can still use either Flixel/OpenFL, OpenFL, Heaps, or Kha! Which is kinda amazing... Using Flixel to make apps?? Hahah
 
-Flutter
+**Flutter**
   - uses Dart, which is basically Google’s version of Haxe
   - has hot-loading or whatever so you don’t have to build to see the UI, similar to a scene editor
+  - just works
+  - quick, light, simple
 
 Xamarin
-  - C#, classic .NET style build ‘n deploy
+  - C#, classic .NET style build ‘n deploy which can be slow, especially if using Visual Studio, and handling emulators ‘n crap
 
 React
   - i’m not a fan of javascript or anything web-related. I’d rather write it in a systems language and let the transpiler do it’s magic
+  - i’m def not a fan of Facebook!
 - - -
 
 http://www.haxeui.org/getting-started/backends/
