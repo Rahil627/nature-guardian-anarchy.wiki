@@ -19,4 +19,4 @@ http://www.haxeui.org/getting-started/backends/
   - so, HaxeUI only provides native UI for desktop targets via wxWidgets.
   - Heaps/HashLink, Flixel/OpenFL, NME, Kha all provide non-native UI for all targets (mobile, web, desktop)
   - * anyway, **this is pretty fucking amazing, especially when you’re already familiar with a backend because it’s the same backend for a game engine! You could just add particle effects to button presses or crazy screen transitions or whatever cool games stuff to your apps! This is wayyyy coooler. Forget the native crap!**
- - i’d guess NME is the best choice though, for native api bindings
+ - i’d guess NME is the best choice though, for native api bindings, in case you need to access something... say the camera, maps, windowing, or whatever
