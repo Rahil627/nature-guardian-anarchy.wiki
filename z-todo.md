@@ -1,4 +1,4 @@
-how to organize?:
+#### how to organize?
 
 local neighborhood
   - this could be quite easy from a hippie town like Dulan... But those aren’t quite the right people... are they? Hmmm.. I’m not sure. It would have to be a selective invite.
@@ -14,3 +14,10 @@ national
 
 international
   - just have to network to other communities that live in nature: anarchist, grassroots, arts, whatever labels they may be hiding under
+
+### problems of quality control
+Hmmm, yeah... it would be hard to control what kind of people come in, the quality of people... tough. But maybe that’s not bad. It’ll just be a... pop hippie server? Ugh. That would be directionless. Nah, it can’t just be plain hippies. **It must be people with a certain ethic: caring.**
+
+I mean, it’s guardians right? Not just an anarchy in nature. It should be active people. People that actively restore nature, build communities, organize farmers or indegenous communities, etc. **It has to have that active caring element**.
+
+**Aim toward organizers, ecology-restorers, teachers, gardeners, farmers, people with knowledge, that share knowledge, that are community people.**
