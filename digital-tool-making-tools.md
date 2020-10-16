@@ -13,3 +13,9 @@ Xamarin
 
 React
   - i’m not a fan of javascript or anything web-related. I’d rather write it in a systems language and let the transpiler do it’s magic
+- - -
+
+http://www.haxeui.org/getting-started/backends/
+  - so, HaxeUI only provides native UI for desktop targets via wxWidgets.
+  - Heaps/HashLink, Flixel/OpenFL, NME, Kha all provide non-native UI for all targets (mobile, web, desktop)
+  - * anyway, **this is pretty fucking amazing, especially when you’re already familiar with a backend because it’s the same backend for a game engine! You could just add particle effects to button presses or crazy screen transitions or whatever cool games stuff to your apps! This is wayyyy coooler. Forget the native crap!**
