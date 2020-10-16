@@ -1,9 +1,10 @@
 a simple list of tools to make apps/web-sites
 
-Haxe
+**Haxe**
+  - this is a super interesting option for game makers
   - HaxeUI allows native bindings through wxWidgets for desktop targets, but there are no mobile native UI bindings
   - using this for server-side code is awesome though, and node.js bindings are well maintained
-  - can use NME and HaxeUI together to have the power of a core framework with native api bindings and the UI logic of HaxeUI. This combo allow for a lot of creative freedom.
+  - can use NME and HaxeUI together to have the power of a core framework with native api bindings and the UI logic of HaxeUI. This combo allows for a lot of creative freedom.
   - otherwise, can still use either Flixel/OpenFL, OpenFL, Heaps, or Kha! Which is kinda amazing... Using Flixel to make apps?? Hahah
 
 **Flutter**
@@ -11,9 +12,11 @@ Haxe
   - has hot-loading or whatever so you don’t have to build to see the UI, similar to a scene editor
   - just works
   - quick, light, simple
+  - backed by Google
 
 Xamarin
-  - C#, classic .NET style build ‘n deploy which can be slow, especially if using Visual Studio, and handling emulators ‘n crap
+  - C#
+  - classic Mono build ‘n deploy can be slow, especially if using Visual Studio, and handling emulators ‘n crap, but, Mono is extremely well supported, so it’ll only get better
 
 React
   - i’m not a fan of javascript or anything web-related. I’d rather write it in a systems language and let the transpiler do it’s magic
