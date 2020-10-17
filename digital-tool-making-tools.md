@@ -1,6 +1,6 @@
 a simple list of tools to make apps/web-sites
 
-**Haxe**
+Haxe
   - this is a super interesting option for game makers
   - HaxeUI allows native bindings through wxWidgets for desktop targets, but there are no mobile native UI bindings
   - using this for server-side code is awesome though, and node.js bindings are well maintained
@@ -8,15 +8,20 @@ a simple list of tools to make apps/web-sites
   - otherwise, can still use either Flixel/OpenFL, OpenFL, Heaps, or Kha! Which is kinda amazing... Using Flixel to make apps?? Hahah
 
 **Flutter**
-  - uses Dart, which is basically Google’s version of Haxe
+  - Dart, which is basically Google’s version of Haxe
   - has hot-loading or whatever so you don’t have to build to see the UI, similar to a scene editor
   - just works
   - quick, light, simple
-  - backed by Google
+  - backed by Google, yet open-source?
+  - follows both Android and iOS design guidelines 
+  - this now seems to be by far the best choice for cross-platform native ui
 
 Xamarin
   - C#
   - classic Mono build ‘n deploy can be slow, especially if using Visual Studio, and handling emulators ‘n crap, but, Mono is extremely well supported, so it’ll only get better
+
+Cordova (by Apache, aka PhoneGap)
+  - i don’t remember what, but something about it’s implementation seemed a but strange to me. May it wasn’t 100% native? Not sure...
 
 React
   - i’m not a fan of javascript or anything web-related. I’d rather write it in a systems language and let the transpiler do it’s magic
