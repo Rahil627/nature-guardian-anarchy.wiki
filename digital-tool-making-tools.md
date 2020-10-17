@@ -1,12 +1,6 @@
 a simple list of tools to make apps/web-sites
 
-Haxe
-  - this is a super interesting option for game makers
-  - HaxeUI allows native bindings through wxWidgets for desktop targets, but there are no mobile native UI bindings
-  - using this for server-side code is awesome though, and node.js bindings are well maintained
-  - can use NME and HaxeUI together to have the power of a core framework with native api bindings and the UI logic of HaxeUI. This combo allows for a lot of creative freedom.
-  - otherwise, can still use either Flixel/OpenFL, OpenFL, Heaps, or Kha! Which is kinda amazing... Using Flixel to make apps?? Hahah
-
+### main
 **Flutter**
   - Dart, which is basically Google’s version of Haxe
   - has hot-loading or whatever so you don’t have to build to see the UI, similar to a scene editor
@@ -26,10 +20,22 @@ Cordova (by Apache, aka PhoneGap)
 React
   - i’m not a fan of javascript or anything web-related. I’d rather write it in a systems language and let the transpiler do it’s magic
   - i’m def not a fan of Facebook!
+
+### others
+HaxeUI
+  - this is a super interesting option for game makers
+  - HaxeUI allows native bindings through wxWidgets for desktop targets, but there are no mobile native UI bindings
+  - using this for server-side code is awesome though, and node.js bindings are well maintained
+  - can use NME and HaxeUI together to have the power of a core framework with native api bindings and the UI logic of HaxeUI. This combo allows for a lot of creative freedom.
+  - otherwise, can still use either Flixel/OpenFL, OpenFL, Heaps, or Kha! Which is kinda amazing... Using Flixel to make apps?? Hahah
+
+Kivy
+  - python
+
 - - -
 
 http://www.haxeui.org/getting-started/backends/
   - so, HaxeUI only provides native UI for desktop targets via wxWidgets.
   - Heaps/HashLink, Flixel/OpenFL, NME, Kha all provide non-native UI for all targets (mobile, web, desktop)
   - * anyway, **this is pretty fucking amazing, especially when you’re already familiar with a backend because it’s the same backend for a game engine! You could just add particle effects to button presses or crazy screen transitions or whatever cool games stuff to your apps! This is wayyyy coooler. Forget the native crap!**
- - i’d guess NME is the best choice though, for native api bindings, in case you need to access something... say the camera, maps, windowing, or whatever
+ - i’d guess NME is the best choice though, for native api bindings, in case you need to access something... say the camera, gps, windowing, or whatever
