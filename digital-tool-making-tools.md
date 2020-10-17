@@ -2,7 +2,7 @@ a simple list of tools to make apps/web-sites
 
 written on 10/2020
 
-some restrictions: cross-platform (especially mobile), native ui
+some restrictions: cross-platform (especially mobile, and web would be dope), native ui
 
 ### main
 **Flutter**
