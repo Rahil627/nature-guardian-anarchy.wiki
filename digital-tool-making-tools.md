@@ -1,34 +1,42 @@
 a simple list of tools to make apps/web-sites
 
+written on 10/2020
+
+some restrictions: cross-platform (especially mobile), native ui
+
 ### main
 **Flutter**
   - Dart, which is basically Google’s version of Haxe
-  - has hot-loading or whatever so you don’t have to build to see the UI, similar to a scene editor
+  - has hot-loading or whatever so you don’t have to re-build ‘n compile to see the UI, similar to a 2d scene editor
   - just works
   - quick, light, simple
   - backed by Google, yet open-source?
-  - follows both Android and iOS design guidelines 
-  - this now seems to be by far the best choice for cross-platform native ui
+  - contemporary widgets both Android and iOS design guidelines
+  - at the moment, this seems to be _by far_ the best choice for cross-platform native ui
 
 Xamarin
   - C#
-  - classic Mono build ‘n deploy can be slow, especially if using Visual Studio, and handling emulators ‘n crap, but, Mono is extremely well supported, so it’ll only get better
-  - like .NET, it’s probably pays off for huge projects, since you get the features of C#
+  - old school Mono build ‘n compile workflow can be less intuitive and slow, especially if using Visual Studio, handling emulators ‘n crap
+  - Mono is extremely well supported (Unity, Godot, MonoGame)
+  - like .NET, it’s probably pays off for huge projects, since you get the features of C#, and is likely a fit choice by systems programmers
 
-Cordova (by Apache, aka PhoneGap)
+Cordova (aka PhoneGap)
   - i don’t remember what, but something about it’s implementation seemed a but strange to me. May it wasn’t 100% native? Not sure...
 
-React
+React Native
   - i’m not a fan of javascript or anything web-related. I’d rather write it in a systems language and let the transpiler do it’s magic
   - i’m def not a fan of Facebook!
 
 ### others
+
+
 HaxeUI
   - this is a super interesting option for game makers
+  - the main problem with all things Haxe: just not enough open-source dev love, and almost zero commercial support
   - HaxeUI allows native bindings through wxWidgets for desktop targets, but there are no mobile native UI bindings
   - using this for server-side code is awesome though, and node.js bindings are well maintained
-  - can use NME and HaxeUI together to have the power of a core framework with native api bindings and the UI logic of HaxeUI. This combo allows for a lot of creative freedom. ...but NME’s user-base is tiny. :/
-  - otherwise, can still use either Flixel/OpenFL/Lime, OpenFL/Lime, Heaps/HashLink, or Kha! Which is kinda amazing... Using Flixel to make apps?? Hahah. Why not!?
+  - it seems possible to use NME and HaxeUI together to have the power of a core framework with native api bindings(?) and the UI logic of HaxeUI. This combo allows for a lot of creative freedom. ...but NME’s user-base is tiny
+  - otherwise, can still use either Flixel/OpenFL/Lime, OpenFL/Lime, Heaps/HashLink, or Kha! Which is kinda amazing... Using Flixel or Heaps game engines to make apps?? Hahah. Why not!?
 
 Kivy
   - python
