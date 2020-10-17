@@ -28,7 +28,9 @@ React Native
   - i’m def not a fan of Facebook!
 
 ### others
-
+dear imgui
+  - C++
+  - perhaps replaces qt?
 
 HaxeUI
   - this is a super interesting option for game makers
