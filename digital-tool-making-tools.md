@@ -33,6 +33,7 @@ dear imgui
   - perhaps replaces qt?
   - “Dear ImGui is a bloat-free graphical user interface library for C++. It outputs optimized vertex buffers that you can render anytime in your 3D-pipeline enabled application. It is fast, portable, renderer agnostic and self-contained (no external dependencies).”... you can integrate it into game engines
   - tons of backends / maintained compatibility
+  - this seems to be more for tooling purposes as opposed to public use...
 
 HaxeUI
   - this is a super interesting option for game makers
