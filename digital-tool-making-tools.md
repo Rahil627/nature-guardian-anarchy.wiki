@@ -13,6 +13,7 @@ a simple list of tools to make apps/web-sites
 Xamarin
   - C#
   - classic Mono build ‘n deploy can be slow, especially if using Visual Studio, and handling emulators ‘n crap, but, Mono is extremely well supported, so it’ll only get better
+  - like .NET, it’s probably pays off for huge projects, since you get the features of C#
 
 Cordova (by Apache, aka PhoneGap)
   - i don’t remember what, but something about it’s implementation seemed a but strange to me. May it wasn’t 100% native? Not sure...
@@ -26,8 +27,8 @@ HaxeUI
   - this is a super interesting option for game makers
   - HaxeUI allows native bindings through wxWidgets for desktop targets, but there are no mobile native UI bindings
   - using this for server-side code is awesome though, and node.js bindings are well maintained
-  - can use NME and HaxeUI together to have the power of a core framework with native api bindings and the UI logic of HaxeUI. This combo allows for a lot of creative freedom.
-  - otherwise, can still use either Flixel/OpenFL, OpenFL, Heaps, or Kha! Which is kinda amazing... Using Flixel to make apps?? Hahah
+  - can use NME and HaxeUI together to have the power of a core framework with native api bindings and the UI logic of HaxeUI. This combo allows for a lot of creative freedom. ...but NME’s user-base is tiny. :/
+  - otherwise, can still use either Flixel/OpenFL/Lime, OpenFL/Lime, Heaps/HashLink, or Kha! Which is kinda amazing... Using Flixel to make apps?? Hahah. Why not!?
 
 Kivy
   - python
